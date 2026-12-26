@@ -1,0 +1,21 @@
+# Initialize and connect a repository
+git init
+git remote add origin <repository-url>
+
+# Check status and stage changes
+git status
+git add .
+git commit -m "Initial commit"
+
+# Push to the main branch
+git branch -M main
+git push -u origin main
+
+# Create and switch to a branch
+git switch -c <branch-name>
+
+# Update a branch
+git pull origin main
+
+# View history
+git log --oneline --graph --decorate
